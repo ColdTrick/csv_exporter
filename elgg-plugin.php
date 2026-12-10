@@ -108,4 +108,9 @@ return [
 			],
 		],
 	],
+	'view_extensions' => [
+		'admin.css' => [
+			'csv_exporter/preview.css' => [],
+		],
+	],
 ];

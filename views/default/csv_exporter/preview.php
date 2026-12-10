@@ -126,7 +126,7 @@ $content .= elgg_view('navigation/pagination', [
 	'limit' => $limit,
 	'offset' => $offset,
 	'count' => elgg_get_entities($options),
-	'base_url' => elgg_http_add_url_query_elements(elgg_get_current_url() . '#preview', [
+	'base_url' => elgg_http_add_url_query_elements(elgg_get_current_url() . '#csv_exporter_preview', [
 		'type_subtype' => empty($subtype) ? $type : "{$type}:{$subtype}",
 		'exportable_values' => $exportable_values,
 		'owner_guid' => elgg_extract('owner_guid', $vars) ?: null,
@@ -139,4 +139,4 @@ $content .= elgg_view('navigation/pagination', [
 	]),
 ]);
 
-echo elgg_view_module('info', elgg_echo('csv_exporter:admin:preview:title'), $content, ['id' => 'preview']);
+echo elgg_view_module('info', elgg_echo('csv_exporter:admin:preview:title'), $content, ['id' => 'csv_exporter_preview']);

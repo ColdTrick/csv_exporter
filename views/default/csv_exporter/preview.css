@@ -1,0 +1,7 @@
+#csv_exporter_preview {
+	margin-top: 1rem;
+	
+	> .elgg-body {
+		overflow: auto;
+	}
+}
