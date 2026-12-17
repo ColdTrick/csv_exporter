@@ -5,7 +5,7 @@ require_once(dirname(__FILE__) . '/lib/functions.php');
 return [
 	'plugin' => [
 		'name' => 'CSV Exporter',
-		'version' => '16.0.1',
+		'version' => '16.0.2',
 	],
 	'entities' => [
 		[
